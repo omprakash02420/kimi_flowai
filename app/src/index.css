@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 44 20% 94%;
+    --foreground: 240 18% 12%;
+    --card: 44 14% 91%;
+    --card-foreground: 240 18% 12%;
+    --popover: 44 20% 94%;
+    --popover-foreground: 240 18% 12%;
+    --primary: 240 18% 12%;
+    --primary-foreground: 44 20% 94%;
+    --secondary: 44 14% 91%;
+    --secondary-foreground: 240 18% 12%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --muted: 44 14% 91%;
+    --muted-foreground: 240 6% 44%;
+    --accent: 15 80% 54%;
+    --accent-foreground: 0 0% 100%;
+    --border: 44 12% 82%;
+    --input: 44 12% 82%;
+    --ring: 15 80% 54%;
+    --radius: 0.5rem;
+    --sidebar-background: 44 20% 94%;
+    --sidebar-foreground: 240 18% 12%;
+    --sidebar-primary: 15 80% 54%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 44 14% 91%;
+    --sidebar-accent-foreground: 240 18% 12%;
+    --sidebar-border: 44 12% 82%;
+    --sidebar-ring: 15 80% 54%;
+  }
+
+  body {
+    @apply bg-stone text-ink antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .label-mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .heading-hero {
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    font-size: clamp(40px, 5.5vw, 72px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .heading-section {
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    font-size: clamp(32px, 3.5vw, 48px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .body-text {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg bg-signal text-white font-medium transition-all duration-200;
+  }
+  .btn-primary:hover {
+    @apply bg-signal-dark;
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg border border-stone-dark/50 text-ink font-medium transition-all duration-200;
+  }
+  .btn-outline:hover {
+    @apply border-ink bg-ink/5;
+  }
+}
